@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [stacksmashing](https://github.com/stacksmashing) project's [tamarin-firmware](https://github.com/stacksmashing/tamarin-firmware). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original GPL-3.0 license is kept unchanged.
+
 # Tamarin Firmware
 ![Tamarin Logo](https://github.com/stacksmashing/tamarin-firmware/blob/main/media/tamarin-logo-300.png?raw=true)
 
